@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "my-app",
-    "slug": "edu-app",
+    "slug": "app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -48,7 +48,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "b024428a-4cd6-42c6-bf38-fcf933559fc0"
+        "projectId": "2ac43607-b9ad-4bef-bea0-03333dae1e30"
       }
     },
     "owner": "dehubrender"
